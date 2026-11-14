@@ -23,7 +23,7 @@ Live site: https://ignasans.github.io/portfolio-policies/
 | `pylon` | Hourly — Timesheet & Pay | `com.ianskaitis.pylon` | [privacy/pylon.html](privacy/pylon.html) |
 | `harbour` | Haven — Home Inventory | `com.ianskaitis.harbour` | [privacy/harbour.html](privacy/harbour.html) |
 | `vega` | Sproutly — Plant Care | `com.ianskaitis.vega` | [privacy/vega.html](privacy/vega.html) |
-| `onyx` | PetFile — Pet Records | `com.ianskaitis.onyx` | [privacy/onyx.html](privacy/onyx.html) |
+| `onyx` | Last Ferry: Coastal Car Chase (replaced PetFile on this package) | `com.ianskaitis.onyx` | [privacy/onyx.html](privacy/onyx.html) |
 | `orbit` | Shiftly — Shift Work Calendar | `com.ianskaitis.orbit` | [privacy/orbit.html](privacy/orbit.html) |
 | `cinder` | MileMark — Mileage & Receipts | `com.ianskaitis.cinder` | [privacy/cinder.html](privacy/cinder.html) |
 | `lumen` | Echo Notes — Offline Voice Notes | `com.ianskaitis.lumen` | [privacy/lumen.html](privacy/lumen.html) |
