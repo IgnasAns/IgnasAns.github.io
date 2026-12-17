@@ -1,6 +1,6 @@
 # Privacy Policy for Do It Mate
 
-Last updated: 30 September 2026
+Last updated: 14 December 2026
 
 Do It Mate ("the app") helps small groups keep each other to their goals. This
 policy says what the app collects, why, who can see it, and how to delete it.
@@ -20,9 +20,13 @@ policy says what the app collects, why, who can see it, and how to delete it.
   reminders off in the app (You, then Reminders) or in your phone's settings.
 - **Timezone.** Your device's timezone, so deadlines and the weekly recap follow
   your own day.
-- **Purchases.** If you subscribe to Do It Mate Pro, Google Play takes the
-  payment. We receive a purchase token and confirm it with Google to switch Pro
+- **Purchases.** If you subscribe to Do It Mate Pro, Google Play or the App
+  Store takes the payment. We receive a purchase token (Google Play) or a
+  transaction ID (App Store) and confirm it with Google or Apple to switch Pro
   on. We never see your card details.
+- **Reports and blocks.** If you report a message, comment, check-in or person,
+  we keep the report, who sent it and what it is about, so we can look at it.
+  If you block someone, we keep that so their posts stay hidden for you.
 - **Usage and diagnostics.** Basic events (for example, opening a screen or
   checking in), the app version and crash information, linked to your account,
   to fix problems and see what works.
@@ -39,8 +43,8 @@ payment card details.
 - **Nobody else.** There is no public feed and no way to browse other people's
   data.
 - **Service providers.** We use Supabase (database, authentication, file
-  storage and server functions), Expo (delivery of push notifications) and
-  Google Play (billing). They handle data only to provide those services.
+  storage and server functions), Expo (delivery of push notifications), and
+  Google Play and the App Store (billing). They handle data only to provide those services.
 - **We do not sell your data and the app shows no ads.**
 
 ## Money
@@ -72,4 +76,4 @@ tell you in the app.
 
 ## Contact
 
-Use the developer contact shown on the Do It Mate page in Google Play.
+Use the developer contact shown on the Do It Mate page in the App Store or Google Play.
