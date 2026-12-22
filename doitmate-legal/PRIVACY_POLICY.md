@@ -1,6 +1,6 @@
 # Privacy Policy for Do It Mate
 
-Last updated: 14 December 2026
+Last updated: 22 December 2026
 
 Do It Mate ("the app") helps small groups keep each other to their goals. This
 policy says what the app collects, why, who can see it, and how to delete it.
@@ -43,7 +43,7 @@ payment card details.
 - **Nobody else.** There is no public feed and no way to browse other people's
   data.
 - **Service providers.** We use Supabase (database, authentication, file
-  storage and server functions), Expo (delivery of push notifications), and
+  storage and server functions), Google and Apple (delivery of push notifications), and
   Google Play and the App Store (billing). They handle data only to provide those services.
 - **We do not sell your data and the app shows no ads.**
 
