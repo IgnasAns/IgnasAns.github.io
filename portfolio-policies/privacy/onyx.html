@@ -20,7 +20,7 @@
 <dt>Package name</dt><dd>com.ianskaitis.onyx</dd>
 <dt>Developer</dt><dd>Ignas Anskaitis, an individual developer</dd>
 <dt>Contact</dt><dd><a href="mailto:ianskaitis@gmail.com">ianskaitis@gmail.com</a></dd>
-<dt>Effective date</dt><dd>23 December 2026 (version 3.0)</dd>
+<dt>Effective date</dt><dd>23 December 2026 (version 3.1)</dd>
 </dl>
 </div>
 
@@ -33,7 +33,8 @@ this policy. If you do not agree, please uninstall the app.</p>
 <p>The game has no account and never asks for your name, email address or location. Your progress and
 settings are stored on your device. The game offers optional <strong>ads from Google AdMob</strong>
 (you are asked for consent first where the law requires it) and sends <strong>usage statistics</strong>
-to Google&#8217;s Firebase Analytics. There is nothing to buy in it. The developer never receives your
+to Google&#8217;s Firebase Analytics. It has a small optional shop; <strong>Google Play</strong> handles every
+payment. The developer never receives your
 name or anything that identifies you personally, and never sells data.</p>
 <p>Until version 2.2.1 this app was a different game, Last Ferry: Coastal Car Chase. The section about
 older versions below covers what only that game did.</p>
@@ -64,11 +65,27 @@ Google&#8217;s privacy policy:
 <a href="https://policies.google.com/privacy" rel="noopener noreferrer nofollow">https://policies.google.com/privacy</a>.</li>
 </ul>
 
+<h2>Purchases (Google Play Billing)</h2>
+<p>The game sells gold and two packs for real money. Buying is always optional. The payment is handled
+entirely by <strong>Google Play</strong>: the developer never sees your card, your payment details or your
+address. The game asks Google Play which packs you own and which purchases are still to be handed over,
+and keeps a short code for each purchase in the saved game on your device, so that nothing is lost or
+counted twice. Google Play shows the developer an order number, the product, the price, the country and the
+date, which are kept as long as tax law requires. Refunds are handled by Google Play:
+<a href="https://support.google.com/googleplay/answer/2479637" rel="noopener noreferrer nofollow">https://support.google.com/googleplay/answer/2479637</a>.</p>
+
+<h2>Reminders</h2>
+<p>If you switch reminders on, your own device shows up to three notifications after you put the game away,
+for example when your crew has collected its gold. They are set on the device itself. No message comes from a
+server and nothing about them leaves your device. You can switch them off in the game&#8217;s settings or
+in the Android settings.</p>
+
 <h2>Usage statistics (Google Analytics for Firebase)</h2>
 <p>The game uses <strong>Google Analytics for Firebase</strong> to understand, in aggregate, how it is
 played, so that problems can be fixed and the difficulty balanced. It sends game events such as
 &#8220;dig started&#8221;, &#8220;dig ended&#8221; (how deep you got, the time, the gold),
-&#8220;upgrade bought with gold&#8221;, &#8220;boss beaten&#8221; and &#8220;ad watched&#8221;, together with
+&#8220;upgrade bought with gold&#8221;, &#8220;boss beaten&#8221;, &#8220;ad watched&#8221;, &#8220;shop
+opened&#8221; and &#8220;product bought&#8221; (which product and its price), together with
 an app-instance identifier, device model, operating system and app version, language and approximate
 country. These events never contain your name, your email address or anything you typed. Where
 consent is required, nothing is sent until you have answered Google&#8217;s consent form, and
@@ -76,7 +93,9 @@ measurement follows your answer.</p>
 
 <h2>Permissions</h2>
 <ul>
-<li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>: ads and statistics. The game itself never goes online.</li>
+<li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>: ads, the shop and statistics. The digging itself needs no connection.</li>
+<li><code>com.android.vending.BILLING</code>: purchases through Google Play.</li>
+<li><code>POST_NOTIFICATIONS</code>: reminders. Android asks you only when you switch them on.</li>
 <li><code>com.google.android.gms.permission.AD_ID</code> and the Android advertising-services
 permissions (<code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>,
 <code>ACCESS_ADSERVICES_TOPICS</code>): let Google&#8217;s ads and analytics libraries read the
@@ -95,8 +114,9 @@ has sent personal information to the developer, write to
 <a href="mailto:ianskaitis@gmail.com">ianskaitis@gmail.com</a> and it will be deleted.</p>
 
 <h2>Your rights, and deleting your data</h2>
-<p>The developer holds no personal data about you: your progress stays on your device, and advertising
-and statistics data is processed by Google under its own policies.</p>
+<p>Apart from the order records Google Play shows for purchases, the developer holds no personal data about you:
+your progress stays on your device, and advertising, payment and statistics data is processed by Google under its
+own policies.</p>
 <ul>
 <li>Progress and settings on your device: clear the app&#8217;s data or uninstall the app.</li>
 <li>Your consent to ads and statistics: <em>Ad choices</em> in the settings, and the
@@ -114,16 +134,16 @@ safeguards described in Google&#8217;s policies. The developer runs no server th
 data. All traffic between the app and Google&#8217;s services is encrypted in transit (HTTPS).</p>
 
 <h2>Third-party services</h2>
-<p>The only third parties involved are Google&#8217;s services named above: AdMob and Analytics for
-Firebase. The app contains no other advertising network, data broker or social-media tracking. This
+<p>The only third parties involved are Google&#8217;s services named above: AdMob, Google Play Billing and
+Analytics for Firebase. The app contains no other advertising network, data broker or social-media tracking. This
 privacy-policy website contains no cookies, no analytics and no tracking scripts.</p>
 
 <h2>Older versions (Last Ferry, up to 2.2.1)</h2>
 <p>Versions before 3.0 were the driving game Last Ferry. Besides the services above, that game showed a
 full-screen ad between some runs, offered one purchase (&#8220;No ads&#8221;) processed by Google Play
 Billing, and sent the time of your best run to an optional Google Play Games leaderboard if you were
-signed in to Play Games. The developer never saw your payment details. Version 3.0 has neither the
-purchase nor the leaderboard. You can delete your Play Games data at
+signed in to Play Games. The developer never saw your payment details. The present game has
+neither that purchase nor the leaderboard. You can delete your Play Games data at
 <a href="https://myaccount.google.com/data-and-privacy" rel="noopener noreferrer nofollow">https://myaccount.google.com/data-and-privacy</a>,
 and refunds are handled by Google Play:
 <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener noreferrer nofollow">https://support.google.com/googleplay/answer/2479637</a>.</p>
